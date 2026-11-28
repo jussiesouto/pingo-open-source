@@ -1,0 +1,9 @@
+# Modified by the Pingo project from Tucano 0.2.29.
+node_modules
+out
+dist
+*.log
+.DS_Store
+.pingo
+.wrangler
+build/whisper

@@ -1,0 +1,30 @@
+Pingo Open Source
+Derived from Tucano 0.2.29 by eduwxyz and contributors, licensed under Apache-2.0.
+Original source: https://github.com/eduwxyz/tucano/tree/68cf5da1cb5a1f589926ac819c46d9ffd7645988
+Pingo contributors changed the name, mascot, artwork, colors and default agent names.
+This source edition also adapts the repository links, documentation and distribution settings.
+
+Modified assets and structured data files
+build/icon.icns
+build/icon.png
+build/icons/1024x1024.png
+build/icons/128x128.png
+build/icons/16x16.png
+build/icons/256x256.png
+build/icons/32x32.png
+build/icons/48x48.png
+build/icons/512x512.png
+build/icons/64x64.png
+build/sounds/pingo-chama.wav
+build/sounds/pingo-pronto.wav
+build/tray.png
+package-lock.json
+package.json
+src/renderer/public/apple-touch-icon.png
+src/renderer/public/favicon.png
+src/renderer/src/assets/pingo.png
+test/fixtures/antigravity-stream.jsonl
+test/fixtures/cline-stream-recorded.jsonl
+test/fixtures/codex-app-turn.jsonl
+test/fixtures/cursor-stream.jsonl
+test/fixtures/grok-stream-recorded.jsonl
