@@ -7,7 +7,8 @@ describe('Settings › General › Notifications', () => {
     const hint = notifyHint('insecure', true)!
     expect(hint).toMatch(/HTTPS/)
     expect(hint).toMatch(/Telegram/)
-    expect(hint).toMatch(/iPhone/)
+    expect(hint).toMatch(/Configurações › Servidores|Settings › Servers/)
+    expect(hint).toMatch(/Configurações › Celular|Settings › Phone/)
   })
 
   it('points a Mac to its notification settings and Focus when one was sent', () => {

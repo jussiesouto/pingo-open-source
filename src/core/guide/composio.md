@@ -1,5 +1,5 @@
 # Composio: centenas de apps por um terceiro
-> O conector da Composio: o que ele dá, o preço em privacidade (seus dados passam pelos servidores dela), como conectar e por que cada ação pede aprovação.
+> Como conectar apps pela Composio, quais dados passam pelos servidores dela e quando os agentes precisam de aprovação.
 
 A Composio é um serviço que liga agentes a centenas de apps (Google, Notion, HubSpot, Salesforce…) sem você configurar nada: sem app no Google Cloud, sem token. Fica na loja, em **Negócio e dados**.
 

@@ -1,5 +1,5 @@
 # Time (quem responde a quem)
-> Um agente acima dos outros passa trabalho a quem está abaixo, no canal de cada um, e recebe a resposta. Como montar, o que acontece num pedido, perguntas, cancelar, prazos e limites.
+> Como delegar tarefas entre agentes, acompanhar respostas, esclarecer dúvidas e gerenciar prazos e cancelamentos.
 
 Por padrão os agentes só se falam no mesmo canal. Quando um **responde a** outro, o de cima passa trabalho ao de baixo, e a resposta volta pra onde ele pediu. Você fala com um só, que divide o pedido.
 

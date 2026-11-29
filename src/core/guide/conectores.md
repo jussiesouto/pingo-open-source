@@ -1,5 +1,5 @@
 # Conectores
-> Ligar o Pingo às suas ferramentas (Linear, GitHub, Notion…) por MCP: a loja, os personalizados, login, classes de ferramenta e erros.
+> Como conectar ferramentas por MCP, configurar permissões e resolver erros de login.
 
 Um conector é um servidor MCP: ele dá aos agentes ferramentas de um serviço (ler issues, mandar mensagem, consultar um banco). Os agentes só usam um conector que você liberou na página de cada um, e só no nível que você escolheu.
 

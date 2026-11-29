@@ -1,5 +1,5 @@
 # Quando algo dá errado
-> Diagnóstico dos problemas comuns: agente que não responde, motor sem login, conector pedindo login ou falhando, Docker desligado, limites, rotina que não rodou, aprovação expirada, notificação que não chega.
+> Como diagnosticar falhas de agentes, login, conectores, Docker, limites, rotinas, aprovações e notificações.
 
 ## O agente não responde
 1. Os agentes estão pausados? O botão no topo da barra lateral mostra o ▶ (**Retomar os agentes deste workspace**) e a conversa mostra a nota de pausa. Clique pra retomar.
